@@ -1,5 +1,5 @@
 {
-    "version":  "0.2.0",
+    "version":  "0.2.1",
     "name":  "djosibug",
     "skills":  "./skills/",
     "description":  "Plan, debug, test, and review software changes with GitHub and Playwright.",
@@ -8,6 +8,8 @@
                       "displayName":  "djosibug",
                       "shortDescription":  "Debug, test, and review",
                       "category":  "Developer Tools",
-                      "defaultPrompt":  "Help me diagnose a bug and verify the fix."
+                      "defaultPrompt":  "Help me diagnose a bug and verify the fix.",
+                      "logo":  "./assets/logo.png",
+                      "composerIcon":  "./assets/logo.png"
                   }
 }

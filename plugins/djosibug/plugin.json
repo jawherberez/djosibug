@@ -1,7 +1,7 @@
 {
     "$schema":  "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
     "name":  "djosibug",
-    "version":  "0.2.0",
+    "version":  "0.2.1",
     "description":  "Plan, debug, test, and review software changes with GitHub and Playwright.",
     "extensions":  {
                        "com.openai":  {
@@ -9,7 +9,9 @@
                                                             "displayName":  "djosibug",
                                                             "shortDescription":  "Debug, test, and review",
                                                             "category":  "Developer Tools",
-                                                            "defaultPrompt":  "Help me diagnose a bug and verify the fix."
+                                                            "defaultPrompt":  "Help me diagnose a bug and verify the fix.",
+                                                            "logo":  "./assets/logo.png",
+                                                            "composerIcon":  "./assets/logo.png"
                                                         }
                                       }
                    },
